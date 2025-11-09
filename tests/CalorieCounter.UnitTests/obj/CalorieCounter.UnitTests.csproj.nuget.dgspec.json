@@ -1,0 +1,341 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\tests\\CalorieCounter.UnitTests\\CalorieCounter.UnitTests.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Application\\CalorieCounter.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Application\\CalorieCounter.Application.csproj",
+        "projectName": "CalorieCounter.Application",
+        "projectPath": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Application\\CalorieCounter.Application.csproj",
+        "packagesPath": "C:\\Users\\umarb\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\umarb\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Domain\\CalorieCounter.Domain.csproj": {
+                "projectPath": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Domain\\CalorieCounter.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Domain\\CalorieCounter.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Domain\\CalorieCounter.Domain.csproj",
+        "projectName": "CalorieCounter.Domain",
+        "projectPath": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Domain\\CalorieCounter.Domain.csproj",
+        "packagesPath": "C:\\Users\\umarb\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\umarb\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Infrastructure\\CalorieCounter.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Infrastructure\\CalorieCounter.Infrastructure.csproj",
+        "projectName": "CalorieCounter.Infrastructure",
+        "projectPath": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Infrastructure\\CalorieCounter.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\umarb\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\umarb\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Application\\CalorieCounter.Application.csproj": {
+                "projectPath": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Application\\CalorieCounter.Application.csproj"
+              },
+              "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Domain\\CalorieCounter.Domain.csproj": {
+                "projectPath": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Domain\\CalorieCounter.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.10, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\tests\\CalorieCounter.UnitTests\\CalorieCounter.UnitTests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\tests\\CalorieCounter.UnitTests\\CalorieCounter.UnitTests.csproj",
+        "projectName": "CalorieCounter.UnitTests",
+        "projectPath": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\tests\\CalorieCounter.UnitTests\\CalorieCounter.UnitTests.csproj",
+        "packagesPath": "C:\\Users\\umarb\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\tests\\CalorieCounter.UnitTests\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\umarb\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Application\\CalorieCounter.Application.csproj": {
+                "projectPath": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Application\\CalorieCounter.Application.csproj"
+              },
+              "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Domain\\CalorieCounter.Domain.csproj": {
+                "projectPath": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Domain\\CalorieCounter.Domain.csproj"
+              },
+              "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Infrastructure\\CalorieCounter.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Infrastructure\\CalorieCounter.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.InMemory": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.8.0, )"
+            },
+            "Moq": {
+              "target": "Package",
+              "version": "[4.20.70, )"
+            },
+            "coverlet.collector": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.6.6, )"
+            },
+            "xunit.runner.visualstudio": {
+              "target": "Package",
+              "version": "[2.5.6, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

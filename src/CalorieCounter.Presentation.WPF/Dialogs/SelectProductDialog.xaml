@@ -1,0 +1,55 @@
+﻿<Window x:Class="CalorieCounter.Presentation.WPF.Dialogs.SelectProductDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Выбор продукта" Height="400" Width="500"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize">
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Список продуктов -->
+        <DataGrid Grid.Row="0" x:Name="ProductsGrid" AutoGenerateColumns="False"
+                  IsReadOnly="True" SelectionMode="Single"
+                  Margin="0,0,0,15"
+                  SelectionChanged="ProductsGrid_SelectionChanged">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Название" Binding="{Binding Name}" Width="*"/>
+                <DataGridTextColumn Header="Ккал" Binding="{Binding Calories}" Width="80"/>
+                <DataGridTextColumn Header="Белки" Binding="{Binding Protein}" Width="60"/>
+                <DataGridTextColumn Header="Жиры" Binding="{Binding Fat}" Width="60"/>
+                <DataGridTextColumn Header="Углеводы" Binding="{Binding Carbs}" Width="80"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <!-- Выбор веса -->
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,15">
+            <TextBlock Text="Вес (граммы):" VerticalAlignment="Center" 
+                       Margin="0,0,10,0" FontWeight="SemiBold"/>
+            <TextBox x:Name="WeightTextBox" Width="100" Padding="5" 
+                     Text="100" FontSize="14" TextAlignment="Right"
+                     TextChanged="WeightTextBox_TextChanged"/>
+            <TextBlock Text="г" VerticalAlignment="Center" Margin="5,0,0,0"/>
+        </StackPanel>
+
+        <!-- Предварительный расчет -->
+        <Border Grid.Row="2" Background="#f8f9fa" CornerRadius="5" 
+                Padding="10" Margin="0,0,0,15">
+            <TextBlock x:Name="CalculationText" Text="Выберите продукт для расчета"
+                       FontSize="12" Foreground="DarkSlateGray"/>
+        </Border>
+
+        <!-- Кнопки -->
+        <StackPanel Grid.Row="3" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="❌ Отмена" Click="Cancel_Click" 
+                    Padding="15,8" Margin="0,0,10,0" 
+                    Background="#95a5a6" Foreground="White"/>
+            <Button Content="✅ Выбрать" Click="OK_Click" 
+                    Padding="15,8" Background="#27ae60" Foreground="White"/>
+        </StackPanel>
+    </Grid>
+</Window>

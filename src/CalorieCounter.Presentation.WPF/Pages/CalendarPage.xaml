@@ -1,0 +1,99 @@
+﻿<Page x:Class="CalorieCounter.Presentation.WPF.Pages.CalendarPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Календарь питания">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок с навигацией -->
+        <Border Grid.Row="0" Background="#34495e" Padding="15">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <Button Content="◀" Click="PreviousMonth_Click" 
+                        FontSize="16" Padding="10,5" 
+                        Background="#3498db" Foreground="White"/>
+
+                <TextBlock Grid.Column="1" x:Name="MonthYearTextBlock" 
+                          Text="Месяц Год" FontSize="18" FontWeight="Bold" 
+                          Foreground="White" HorizontalAlignment="Center"
+                          VerticalAlignment="Center"/>
+
+                <Button Grid.Column="2" Content="▶" Click="NextMonth_Click"
+                        FontSize="16" Padding="10,5"
+                        Background="#3498db" Foreground="White"/>
+            </Grid>
+        </Border>
+
+        <!-- Календарь -->
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Margin="10">
+            <ItemsControl x:Name="CalendarItemsControl">
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <UniformGrid Columns="7" Rows="6"/>
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <Border Background="{Binding BackgroundColor}" 
+                                BorderBrush="LightGray" BorderThickness="0.5"
+                                Margin="2" CornerRadius="5"
+                                MouseLeftButtonDown="DayButton_MouseLeftButtonDown">
+                            <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                                <TextBlock Text="{Binding DayNumber}" 
+                                           FontSize="14" FontWeight="Bold"
+                                           HorizontalAlignment="Center"
+                                           Foreground="{Binding DayNumberColor}"/>
+
+                                <TextBlock Text="{Binding CaloriesText}" 
+                                           FontSize="10" Margin="0,2,0,0"
+                                           HorizontalAlignment="Center"
+                                           Foreground="{Binding CaloriesColor}"/>
+
+                                <TextBlock Text="{Binding Indicator}" 
+                                           FontSize="8" Margin="0,1,0,0"
+                                           HorizontalAlignment="Center"/>
+                            </StackPanel>
+                        </Border>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+        </ScrollViewer>
+
+        <!-- Легенда и кнопки -->
+        <Border Grid.Row="2" Background="#ecf0f1" Padding="15">
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <StackPanel Orientation="Horizontal" Margin="0,0,20,0">
+                    <Border Width="15" Height="15" Background="#e74c3c" 
+                            CornerRadius="3" Margin="0,0,5,0"/>
+                    <TextBlock Text="Выше нормы" FontSize="11" VerticalAlignment="Center"/>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal" Margin="0,0,20,0">
+                    <Border Width="15" Height="15" Background="#27ae60" 
+                            CornerRadius="3" Margin="0,0,5,0"/>
+                    <TextBlock Text="В норме" FontSize="11" VerticalAlignment="Center"/>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal" Margin="0,0,20,0">
+                    <Border Width="15" Height="15" Background="#f39c12" 
+                            CornerRadius="3" Margin="0,0,5,0"/>
+                    <TextBlock Text="Ниже нормы" FontSize="11" VerticalAlignment="Center"/>
+                </StackPanel>
+
+                <Button Content="📅 Сегодня" Click="Today_Click"
+                        Padding="10,5" Background="#9b59b6" Foreground="White"
+                        FontSize="12" Margin="20,0,0,0"/>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Page>

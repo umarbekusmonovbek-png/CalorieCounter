@@ -1,0 +1,141 @@
+﻿<Page x:Class="CalorieCounter.Presentation.WPF.Pages.SettingsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Настройки">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="20" MaxWidth="600">
+
+            <!-- Заголовок -->
+            <TextBlock Text="⚙️ Настройки" 
+                       FontSize="24" FontWeight="Bold" 
+                       Margin="0,0,0,20" Foreground="#2c3e50"/>
+
+            <!-- Профиль пользователя -->
+            <Border Background="White" BorderBrush="#ddd" BorderThickness="1" 
+                    CornerRadius="8" Padding="15" Margin="0,0,0,15">
+                <StackPanel>
+                    <TextBlock Text="👤 Профиль пользователя" 
+                               FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
+
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock Grid.Row="0" Grid.Column="0" Text="Имя:" 
+                                   VerticalAlignment="Center" Margin="0,0,10,5"/>
+                        <TextBox Grid.Row="0" Grid.Column="1" x:Name="UserNameTextBox" 
+                                 Text="Пользователь" Margin="0,0,0,5"/>
+
+                        <TextBlock Grid.Row="1" Grid.Column="0" Text="Возраст:" 
+                                   VerticalAlignment="Center" Margin="0,0,10,5"/>
+                        <TextBox Grid.Row="1" Grid.Column="1" x:Name="AgeTextBox" 
+                                 Text="25" Margin="0,0,0,5"/>
+
+                        <TextBlock Grid.Row="2" Grid.Column="0" Text="Пол:" 
+                                   VerticalAlignment="Center" Margin="0,0,10,5"/>
+                        <ComboBox Grid.Row="2" Grid.Column="1" x:Name="GenderComboBox" 
+                                  Margin="0,0,0,5">
+                            <ComboBoxItem Content="Мужской" IsSelected="True"/>
+                            <ComboBoxItem Content="Женский"/>
+                        </ComboBox>
+
+                        <TextBlock Grid.Row="3" Grid.Column="0" Text="Рост (см):" 
+                                   VerticalAlignment="Center" Margin="0,0,10,5"/>
+                        <TextBox Grid.Row="3" Grid.Column="1" x:Name="HeightTextBox" 
+                                 Text="175" Margin="0,0,0,5"/>
+
+                        <TextBlock Grid.Row="4" Grid.Column="0" Text="Вес (кг):" 
+                                   VerticalAlignment="Center" Margin="0,0,10,5"/>
+                        <TextBox Grid.Row="4" Grid.Column="1" x:Name="WeightTextBox" 
+                                 Text="70" Margin="0,0,0,5"/>
+
+                        <TextBlock Grid.Row="5" Grid.Column="0" Text="Активность:" 
+                                   VerticalAlignment="Center" Margin="0,0,10,0"/>
+                        <ComboBox Grid.Row="5" Grid.Column="1" x:Name="ActivityComboBox">
+                            <ComboBoxItem Content="Сидячий"/>
+                            <ComboBoxItem Content="Умеренный" IsSelected="True"/>
+                            <ComboBoxItem Content="Активный"/>
+                        </ComboBox>
+                    </Grid>
+                </StackPanel>
+            </Border>
+
+            <!-- Целевые показатели -->
+            <Border Background="White" BorderBrush="#ddd" BorderThickness="1" 
+                    CornerRadius="8" Padding="15" Margin="0,0,0,15">
+                <StackPanel>
+                    <TextBlock Text="🎯 Целевые показатели" 
+                               FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
+
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock Grid.Row="0" Grid.Column="0" Text="Цель:" 
+                                   VerticalAlignment="Center" Margin="0,0,10,5"/>
+                        <ComboBox Grid.Row="0" Grid.Column="1" x:Name="GoalComboBox" 
+                                  Margin="0,0,0,5" SelectionChanged="GoalComboBox_SelectionChanged">
+                            <ComboBoxItem Content="Похудение"/>
+                            <ComboBoxItem Content="Поддержание" IsSelected="True"/>
+                            <ComboBoxItem Content="Набор массы"/>
+                        </ComboBox>
+
+                        <TextBlock Grid.Row="1" Grid.Column="0" Text="Калории:" 
+                                   VerticalAlignment="Center" Margin="0,0,10,5"/>
+                        <TextBox Grid.Row="1" Grid.Column="1" x:Name="TargetCaloriesTextBox" 
+                                 Text="2000" Margin="0,0,0,5"/>
+
+                        <TextBlock Grid.Row="2" Grid.Column="0" Text="Белки (г):" 
+                                   VerticalAlignment="Center" Margin="0,0,10,5"/>
+                        <TextBox Grid.Row="2" Grid.Column="1" x:Name="TargetProteinTextBox" 
+                                 Text="150" Margin="0,0,0,5"/>
+
+                        <TextBlock Grid.Row="3" Grid.Column="0" Text="Жиры (г):" 
+                                   VerticalAlignment="Center" Margin="0,0,10,5"/>
+                        <TextBox Grid.Row="3" Grid.Column="1" x:Name="TargetFatTextBox" 
+                                 Text="70" Margin="0,0,0,5"/>
+
+                        <TextBlock Grid.Row="4" Grid.Column="0" Text="Углеводы (г):" 
+                                   VerticalAlignment="Center" Margin="0,0,10,0"/>
+                        <TextBox Grid.Row="4" Grid.Column="1" x:Name="TargetCarbsTextBox" 
+                                 Text="250" Margin="0,0,0,0"/>
+                    </Grid>
+
+                    <Button Content="🔄 Рассчитать автоматически" 
+                            Click="CalculateTargets_Click" 
+                            Margin="0,10,0,0" Padding="10,5"
+                            Background="#3498db" Foreground="White"/>
+                </StackPanel>
+            </Border>
+
+            <!-- Кнопки сохранения -->
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                <Button Content="💾 Сохранить настройки" 
+                        Click="SaveSettings_Click" 
+                        Padding="15,8" Background="#27ae60" Foreground="White"
+                        FontWeight="Bold"/>
+            </StackPanel>
+
+        </StackPanel>
+    </ScrollViewer>
+</Page>

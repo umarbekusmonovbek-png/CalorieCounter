@@ -1,0 +1,307 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{74603D88-5B28-45EC-8808-FDF40D5C67A3}|..\\tests\\CalorieCounter.UnitTests\\CalorieCounter.UnitTests.csproj|c:\\users\\umarb\\source\\repos\\caloriecounter.presentation.console\\tests\\caloriecounter.unittests\\caloriecounter.unittests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECDDD277-8C57-4EA5-B717-366703291080}|CalorieCounter.Presentation.WPF\\CalorieCounter.Presentation.WPF.csproj|c:\\users\\umarb\\source\\repos\\caloriecounter.presentation.console\\src\\caloriecounter.presentation.wpf\\caloriecounter.presentation.wpf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{ECDDD277-8C57-4EA5-B717-366703291080}|CalorieCounter.Presentation.WPF\\CalorieCounter.Presentation.WPF.csproj|solutionrelative:caloriecounter.presentation.wpf\\caloriecounter.presentation.wpf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74603D88-5B28-45EC-8808-FDF40D5C67A3}|..\\tests\\CalorieCounter.UnitTests\\CalorieCounter.UnitTests.csproj|c:\\users\\umarb\\source\\repos\\caloriecounter.presentation.console\\tests\\caloriecounter.unittests\\infrastructure\\productrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECDDD277-8C57-4EA5-B717-366703291080}|CalorieCounter.Presentation.WPF\\CalorieCounter.Presentation.WPF.csproj|c:\\users\\umarb\\source\\repos\\caloriecounter.presentation.console\\src\\caloriecounter.presentation.wpf\\serviceproviderextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECDDD277-8C57-4EA5-B717-366703291080}|CalorieCounter.Presentation.WPF\\CalorieCounter.Presentation.WPF.csproj|solutionrelative:caloriecounter.presentation.wpf\\serviceproviderextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DECEF0B-2124-49C1-8D57-624B56B793CD}|CalorieCounter.Domain\\CalorieCounter.Domain.csproj|c:\\users\\umarb\\source\\repos\\caloriecounter.presentation.console\\src\\caloriecounter.domain\\caloriecounter.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0DECEF0B-2124-49C1-8D57-624B56B793CD}|CalorieCounter.Domain\\CalorieCounter.Domain.csproj|solutionrelative:caloriecounter.domain\\caloriecounter.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B754E18-B76B-4C8F-BB76-7684A0ACD86A}|CalorieCounter.Infrastructure\\CalorieCounter.Infrastructure.csproj|c:\\users\\umarb\\source\\repos\\caloriecounter.presentation.console\\src\\caloriecounter.infrastructure\\caloriecounter.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4B754E18-B76B-4C8F-BB76-7684A0ACD86A}|CalorieCounter.Infrastructure\\CalorieCounter.Infrastructure.csproj|solutionrelative:caloriecounter.infrastructure\\caloriecounter.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECDDD277-8C57-4EA5-B717-366703291080}|CalorieCounter.Presentation.WPF\\CalorieCounter.Presentation.WPF.csproj|c:\\users\\umarb\\source\\repos\\caloriecounter.presentation.console\\src\\caloriecounter.presentation.wpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ECDDD277-8C57-4EA5-B717-366703291080}|CalorieCounter.Presentation.WPF\\CalorieCounter.Presentation.WPF.csproj|solutionrelative:caloriecounter.presentation.wpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74603D88-5B28-45EC-8808-FDF40D5C67A3}|..\\tests\\CalorieCounter.UnitTests\\CalorieCounter.UnitTests.csproj|c:\\users\\umarb\\source\\repos\\caloriecounter.presentation.console\\tests\\caloriecounter.unittests\\application\\calculateproductcaloriesquerytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74603D88-5B28-45EC-8808-FDF40D5C67A3}|..\\tests\\CalorieCounter.UnitTests\\CalorieCounter.UnitTests.csproj|c:\\users\\umarb\\source\\repos\\caloriecounter.presentation.console\\tests\\caloriecounter.unittests\\application\\getallproductsquerytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74603D88-5B28-45EC-8808-FDF40D5C67A3}|..\\tests\\CalorieCounter.UnitTests\\CalorieCounter.UnitTests.csproj|c:\\users\\umarb\\source\\repos\\caloriecounter.presentation.console\\tests\\caloriecounter.unittests\\application\\addmealcommandtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B754E18-B76B-4C8F-BB76-7684A0ACD86A}|CalorieCounter.Infrastructure\\CalorieCounter.Infrastructure.csproj|c:\\users\\umarb\\source\\repos\\caloriecounter.presentation.console\\src\\caloriecounter.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B754E18-B76B-4C8F-BB76-7684A0ACD86A}|CalorieCounter.Infrastructure\\CalorieCounter.Infrastructure.csproj|solutionrelative:caloriecounter.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AAC6016-27E0-40E0-9581-6A572CA9D015}|CalorieCounter.Application\\CalorieCounter.Application.csproj|c:\\users\\umarb\\source\\repos\\caloriecounter.presentation.console\\src\\caloriecounter.application\\caloriecounter.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0AAC6016-27E0-40E0-9581-6A572CA9D015}|CalorieCounter.Application\\CalorieCounter.Application.csproj|solutionrelative:caloriecounter.application\\caloriecounter.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECDDD277-8C57-4EA5-B717-366703291080}|CalorieCounter.Presentation.WPF\\CalorieCounter.Presentation.WPF.csproj|c:\\users\\umarb\\source\\repos\\caloriecounter.presentation.console\\src\\caloriecounter.presentation.wpf\\pages\\settingspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECDDD277-8C57-4EA5-B717-366703291080}|CalorieCounter.Presentation.WPF\\CalorieCounter.Presentation.WPF.csproj|solutionrelative:caloriecounter.presentation.wpf\\pages\\settingspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECDDD277-8C57-4EA5-B717-366703291080}|CalorieCounter.Presentation.WPF\\CalorieCounter.Presentation.WPF.csproj|c:\\users\\umarb\\source\\repos\\caloriecounter.presentation.console\\src\\caloriecounter.presentation.wpf\\pages\\dailynutritionpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECDDD277-8C57-4EA5-B717-366703291080}|CalorieCounter.Presentation.WPF\\CalorieCounter.Presentation.WPF.csproj|solutionrelative:caloriecounter.presentation.wpf\\pages\\dailynutritionpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECDDD277-8C57-4EA5-B717-366703291080}|CalorieCounter.Presentation.WPF\\CalorieCounter.Presentation.WPF.csproj|c:\\users\\umarb\\source\\repos\\caloriecounter.presentation.console\\src\\caloriecounter.presentation.wpf\\pages\\calendarpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECDDD277-8C57-4EA5-B717-366703291080}|CalorieCounter.Presentation.WPF\\CalorieCounter.Presentation.WPF.csproj|solutionrelative:caloriecounter.presentation.wpf\\pages\\calendarpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AAC6016-27E0-40E0-9581-6A572CA9D015}|CalorieCounter.Application\\CalorieCounter.Application.csproj|c:\\users\\umarb\\source\\repos\\caloriecounter.presentation.console\\src\\caloriecounter.application\\interfaces\\idailynutritionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AAC6016-27E0-40E0-9581-6A572CA9D015}|CalorieCounter.Application\\CalorieCounter.Application.csproj|solutionrelative:caloriecounter.application\\interfaces\\idailynutritionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0AAC6016-27E0-40E0-9581-6A572CA9D015}|CalorieCounter.Application\\CalorieCounter.Application.csproj|c:\\users\\umarb\\source\\repos\\caloriecounter.presentation.console\\src\\caloriecounter.application\\features\\dailynutrition\\getdailynutritionquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0AAC6016-27E0-40E0-9581-6A572CA9D015}|CalorieCounter.Application\\CalorieCounter.Application.csproj|solutionrelative:caloriecounter.application\\features\\dailynutrition\\getdailynutritionquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CalorieCounter.UnitTests.csproj",
+              "DocumentMoniker": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\tests\\CalorieCounter.UnitTests\\CalorieCounter.UnitTests.csproj",
+              "RelativeDocumentMoniker": "..\\tests\\CalorieCounter.UnitTests\\CalorieCounter.UnitTests.csproj",
+              "ToolTip": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\tests\\CalorieCounter.UnitTests\\CalorieCounter.UnitTests.csproj",
+              "RelativeToolTip": "..\\tests\\CalorieCounter.UnitTests\\CalorieCounter.UnitTests.csproj",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-08T13:52:32.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductRepositoryTests.cs",
+              "DocumentMoniker": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\tests\\CalorieCounter.UnitTests\\Infrastructure\\ProductRepositoryTests.cs",
+              "RelativeDocumentMoniker": "..\\tests\\CalorieCounter.UnitTests\\Infrastructure\\ProductRepositoryTests.cs",
+              "ToolTip": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\tests\\CalorieCounter.UnitTests\\Infrastructure\\ProductRepositoryTests.cs",
+              "RelativeToolTip": "..\\tests\\CalorieCounter.UnitTests\\Infrastructure\\ProductRepositoryTests.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswBIAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T12:36:37.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CalorieCounter.Presentation.WPF.csproj",
+              "DocumentMoniker": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Presentation.WPF\\CalorieCounter.Presentation.WPF.csproj",
+              "RelativeDocumentMoniker": "CalorieCounter.Presentation.WPF\\CalorieCounter.Presentation.WPF.csproj",
+              "ToolTip": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Presentation.WPF\\CalorieCounter.Presentation.WPF.csproj",
+              "RelativeToolTip": "CalorieCounter.Presentation.WPF\\CalorieCounter.Presentation.WPF.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-08T11:16:18.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ServiceProviderExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Presentation.WPF\\ServiceProviderExtensions.cs",
+              "RelativeDocumentMoniker": "CalorieCounter.Presentation.WPF\\ServiceProviderExtensions.cs",
+              "ToolTip": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Presentation.WPF\\ServiceProviderExtensions.cs",
+              "RelativeToolTip": "CalorieCounter.Presentation.WPF\\ServiceProviderExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T12:26:39.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AddMealCommandTests.cs",
+              "DocumentMoniker": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\tests\\CalorieCounter.UnitTests\\Application\\AddMealCommandTests.cs",
+              "RelativeDocumentMoniker": "..\\tests\\CalorieCounter.UnitTests\\Application\\AddMealCommandTests.cs",
+              "ToolTip": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\tests\\CalorieCounter.UnitTests\\Application\\AddMealCommandTests.cs",
+              "RelativeToolTip": "..\\tests\\CalorieCounter.UnitTests\\Application\\AddMealCommandTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T12:10:57.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetAllProductsQueryTests.cs",
+              "DocumentMoniker": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\tests\\CalorieCounter.UnitTests\\Application\\GetAllProductsQueryTests.cs",
+              "RelativeDocumentMoniker": "..\\tests\\CalorieCounter.UnitTests\\Application\\GetAllProductsQueryTests.cs",
+              "ToolTip": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\tests\\CalorieCounter.UnitTests\\Application\\GetAllProductsQueryTests.cs",
+              "RelativeToolTip": "..\\tests\\CalorieCounter.UnitTests\\Application\\GetAllProductsQueryTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T12:18:53.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CalorieCounter.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Infrastructure\\CalorieCounter.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "CalorieCounter.Infrastructure\\CalorieCounter.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Infrastructure\\CalorieCounter.Infrastructure.csproj",
+              "RelativeToolTip": "CalorieCounter.Infrastructure\\CalorieCounter.Infrastructure.csproj",
+              "ViewState": "AgIAAAEAAAAAAAAAAABBwBcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-08T11:16:02.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CalorieCounter.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Domain\\CalorieCounter.Domain.csproj",
+              "RelativeDocumentMoniker": "CalorieCounter.Domain\\CalorieCounter.Domain.csproj",
+              "ToolTip": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Domain\\CalorieCounter.Domain.csproj",
+              "RelativeToolTip": "CalorieCounter.Domain\\CalorieCounter.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-08T11:16:00.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CalculateProductCaloriesQueryTests.cs",
+              "DocumentMoniker": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\tests\\CalorieCounter.UnitTests\\Application\\CalculateProductCaloriesQueryTests.cs",
+              "RelativeDocumentMoniker": "..\\tests\\CalorieCounter.UnitTests\\Application\\CalculateProductCaloriesQueryTests.cs",
+              "ToolTip": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\tests\\CalorieCounter.UnitTests\\Application\\CalculateProductCaloriesQueryTests.cs",
+              "RelativeToolTip": "..\\tests\\CalorieCounter.UnitTests\\Application\\CalculateProductCaloriesQueryTests.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwFQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T12:23:14.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Presentation.WPF\\App.xaml",
+              "RelativeDocumentMoniker": "CalorieCounter.Presentation.WPF\\App.xaml",
+              "ToolTip": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Presentation.WPF\\App.xaml",
+              "RelativeToolTip": "CalorieCounter.Presentation.WPF\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-08T12:26:47.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "CalorieCounter.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "CalorieCounter.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T11:57:30.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IDailyNutritionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Application\\Interfaces\\IDailyNutritionRepository.cs",
+              "RelativeDocumentMoniker": "CalorieCounter.Application\\Interfaces\\IDailyNutritionRepository.cs",
+              "ToolTip": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Application\\Interfaces\\IDailyNutritionRepository.cs",
+              "RelativeToolTip": "CalorieCounter.Application\\Interfaces\\IDailyNutritionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T11:17:06.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SettingsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Presentation.WPF\\Pages\\SettingsPage.xaml.cs",
+              "RelativeDocumentMoniker": "CalorieCounter.Presentation.WPF\\Pages\\SettingsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Presentation.WPF\\Pages\\SettingsPage.xaml.cs",
+              "RelativeToolTip": "CalorieCounter.Presentation.WPF\\Pages\\SettingsPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T11:23:12.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CalorieCounter.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Application\\CalorieCounter.Application.csproj",
+              "RelativeDocumentMoniker": "CalorieCounter.Application\\CalorieCounter.Application.csproj",
+              "ToolTip": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Application\\CalorieCounter.Application.csproj",
+              "RelativeToolTip": "CalorieCounter.Application\\CalorieCounter.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-08T11:15:59.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CalendarPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Presentation.WPF\\Pages\\CalendarPage.xaml.cs",
+              "RelativeDocumentMoniker": "CalorieCounter.Presentation.WPF\\Pages\\CalendarPage.xaml.cs",
+              "ToolTip": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Presentation.WPF\\Pages\\CalendarPage.xaml.cs",
+              "RelativeToolTip": "CalorieCounter.Presentation.WPF\\Pages\\CalendarPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T11:23:02.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DailyNutritionPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Presentation.WPF\\Pages\\DailyNutritionPage.xaml.cs",
+              "RelativeDocumentMoniker": "CalorieCounter.Presentation.WPF\\Pages\\DailyNutritionPage.xaml.cs",
+              "ToolTip": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Presentation.WPF\\Pages\\DailyNutritionPage.xaml.cs",
+              "RelativeToolTip": "CalorieCounter.Presentation.WPF\\Pages\\DailyNutritionPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T11:23:11.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GetDailyNutritionQuery.cs",
+              "DocumentMoniker": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Application\\Features\\DailyNutrition\\GetDailyNutritionQuery.cs",
+              "RelativeDocumentMoniker": "CalorieCounter.Application\\Features\\DailyNutrition\\GetDailyNutritionQuery.cs",
+              "ToolTip": "C:\\Users\\umarb\\source\\repos\\CalorieCounter.Presentation.Console\\src\\CalorieCounter.Application\\Features\\DailyNutrition\\GetDailyNutritionQuery.cs",
+              "RelativeToolTip": "CalorieCounter.Application\\Features\\DailyNutrition\\GetDailyNutritionQuery.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAD4vwwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T11:16:35.727Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

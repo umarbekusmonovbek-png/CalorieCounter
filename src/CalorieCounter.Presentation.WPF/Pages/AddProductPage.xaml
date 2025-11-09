@@ -1,0 +1,72 @@
+﻿<Page x:Class="CalorieCounter.Presentation.WPF.Pages.AddProductPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Добавить продукт">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Заголовок -->
+        <TextBlock Grid.Row="0" Grid.ColumnSpan="2" Text="➕ Добавить новый продукт" 
+                   FontSize="20" FontWeight="Bold" Margin="0,0,0,20"
+                   Foreground="#2c3e50" HorizontalAlignment="Center"/>
+
+        <!-- Название продукта -->
+        <TextBlock Grid.Row="1" Grid.Column="0" Text="Название:" 
+                   VerticalAlignment="Center" Margin="0,0,10,10"/>
+        <TextBox Grid.Row="1" Grid.Column="1" x:Name="NameTextBox" 
+                 Margin="0,0,0,10" Padding="5" FontSize="14"/>
+
+        <!-- Калории -->
+        <TextBlock Grid.Row="2" Grid.Column="0" Text="Калории (на 100г):" 
+                   VerticalAlignment="Center" Margin="0,0,10,10"/>
+        <TextBox Grid.Row="2" Grid.Column="1" x:Name="CaloriesTextBox" 
+                 Margin="0,0,0,10" Padding="5" FontSize="14"/>
+
+        <!-- Белки -->
+        <TextBlock Grid.Row="3" Grid.Column="0" Text="Белки (г):" 
+                   VerticalAlignment="Center" Margin="0,0,10,10"/>
+        <TextBox Grid.Row="3" Grid.Column="1" x:Name="ProteinTextBox" 
+                 Margin="0,0,0,10" Padding="5" FontSize="14"/>
+
+        <!-- Жиры -->
+        <TextBlock Grid.Row="4" Grid.Column="0" Text="Жиры (г):" 
+                   VerticalAlignment="Center" Margin="0,0,10,10"/>
+        <TextBox Grid.Row="4" Grid.Column="1" x:Name="FatTextBox" 
+                 Margin="0,0,0,10" Padding="5" FontSize="14"/>
+
+        <!-- Углеводы -->
+        <TextBlock Grid.Row="5" Grid.Column="0" Text="Углеводы (г):" 
+                   VerticalAlignment="Center" Margin="0,0,10,10"/>
+        <TextBox Grid.Row="5" Grid.Column="1" x:Name="CarbsTextBox" 
+                 Margin="0,0,0,10" Padding="5" FontSize="14"/>
+
+        <!-- Сообщение об ошибке -->
+        <TextBlock Grid.Row="6" Grid.ColumnSpan="2" x:Name="ErrorTextBlock"
+                   Foreground="Red" TextWrapping="Wrap" Margin="0,10,0,10"
+                   Visibility="Collapsed"/>
+
+        <!-- Кнопки -->
+        <StackPanel Grid.Row="7" Grid.ColumnSpan="2" Orientation="Horizontal" 
+                    HorizontalAlignment="Right" Margin="0,20,0,0">
+            <Button Content="❌ Отмена" Click="Cancel_Click" 
+                    Padding="15,8" Margin="0,0,10,0" 
+                    Background="#95a5a6" Foreground="White"/>
+            <Button Content="✅ Сохранить" Click="Save_Click" 
+                    Padding="15,8" Background="#27ae60" Foreground="White"/>
+        </StackPanel>
+    </Grid>
+</Page>
